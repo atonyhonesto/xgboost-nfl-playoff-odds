@@ -1,2 +1,2 @@
 game_id,week,gameday,home_team,away_team,home_p_playoffs_win,home_p_playoffs_loss,home_p_division_win,home_p_division_loss,home_p_bye_win,home_p_bye_loss,away_p_playoffs_win,away_p_playoffs_loss,away_p_division_win,away_p_division_loss,away_p_bye_win,away_p_bye_loss,swing
-2026_13_DAL_SEA,13,2026-12-07,SEA,DAL,0.443,0.244,0.0015,0.0,0.0,0.0,0.18,0.0465,0.1665,0.0455,0.0,0.0,0.3325
+2026_14_PIT_JAX,14,2026-12-14,JAX,PIT,0.994,0.95,0.9905,0.942,0.0345,0.002,0.9675,0.865,0.46,0.2195,0.049,0.0,0.14650000000000007
